@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "model_type": "logreg",
+  "preprocessing": {
+    "num_impute": "median",
+    "cat_impute": "most_frequent",
+    "scaler": "standard"
+  },
+  "data_shape": {
+    "train": [
+      455,
+      30
+    ],
+    "test": [
+      114,
+      30
+    ]
+  }
+}
